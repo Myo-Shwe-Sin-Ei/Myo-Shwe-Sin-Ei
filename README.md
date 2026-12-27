@@ -2,7 +2,7 @@
 
 📊  **Data Science  @ City, University of London** · London
 
-I turn data into end-to-end automated pipelines for commercial use. Business & economics
+I turn data into end-to-end pipelines for commercial use. Business & economics
 background. I care as much about *why the numbers matter* as the methods behind them.
 
 ### 🔧 Toolkit
