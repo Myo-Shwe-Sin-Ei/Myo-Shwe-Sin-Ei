@@ -10,7 +10,7 @@ background. I care as much about *why the numbers matter* as the methods behind 
 
 ###  Featured projects
 - **[FraudGraphUK](https://github.com/Myo-Shwe-Sin-Ei/FraudGraphUK)** - fraud red-flag rules vs graph embeddings on UK company ownership data, 5.7M companies cleaned (Python + Neo4j)
-- **[Vehicle Insurance Fraud Detection](https://github.com/Myo-Shwe-Sin-Ei/Vehicle-Insurance-Fraud-Detection-models-comparison)** - neural network from scratch vs SVM on 15k claims, 6% fraud (Python)
+- **[Vehicle Insurance Fraud Detection](https://github.com/Myo-Shwe-Sin-Ei/Vehicle-Insurance-Fraud-Detection-models-comparison)** - neural network from scratch vs SVM on 15k claims (Python)
 - **[London Air Quality & the ULEZ](https://github.com/Myo-Shwe-Sin-Ei/ULEZ_Visual_Analytics)** - separating policy effect from COVID lockdown (Python)
 - **[London Housing Affordability](https://github.com/Myo-Shwe-Sin-Ei/London_housing_affordability_datascience)** - borough-level affordability analysis with 9 government datasets (Python)
 
